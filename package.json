@@ -45,7 +45,7 @@
 		"eslint-plugin-storybook": "^10.4.6",
 		"eslint-plugin-svelte": "^3.23.0",
 		"globals": "^17.6.0",
-		"mdsvex": "^0.12.8",
+		"mdsvex": "^1.2.0",
 		"playwright": "^1.65.0",
 		"prettier": "^3.9.4",
 		"prettier-plugin-svelte": "^4.1.0",
