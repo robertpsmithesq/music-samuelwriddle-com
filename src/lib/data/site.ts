@@ -11,6 +11,7 @@ export type Recording = {
 	year: string;
 	audioPath: string;
 	featured: boolean;
+	isNew?: boolean;
 };
 
 export type TopRelease = {
@@ -57,10 +58,11 @@ export const navItems: NavItem[] = [
 
 export const recordings: Recording[] = [
 	{
-		title: 'Tomorrow',
-		year: 'September 2025',
-		audioPath: 'audio/sam/Tomorrow - Preview - v1 - Audio.mp3',
-		featured: true
+		title: 'Racecar',
+		year: 'September 2026',
+		audioPath: 'audio/sam/Racecar - Preview - v1 - Audio.mp3',
+		featured: true,
+		isNew: true
 	},
 	{
 		title: 'Always',
@@ -69,16 +71,37 @@ export const recordings: Recording[] = [
 		featured: false
 	},
 	{
+		title: 'Bassic',
+		year: 'September 2026',
+		audioPath: 'audio/sam/Bassic - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
 		title: 'Catharsis',
 		year: 'April 2026',
 		audioPath: 'audio/sam/Catharsis - Preview - v1 - Audio.mp3',
 		featured: false
 	},
 	{
+		title: 'Crushing It',
+		year: 'August 2026',
+		audioPath: 'audio/sam/Crushing It - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
 		title: 'Escape',
 		year: 'March 2026',
 		audioPath: 'audio/sam/Escape - Preview - v1 - Audio.mp3',
 		featured: false
+	},
+	{
+		title: 'Hopeless',
+		year: 'September 2026',
+		audioPath: 'audio/sam/Hopeless - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
 	},
 	{
 		title: 'I Wanna Be Normal',
@@ -93,9 +116,78 @@ export const recordings: Recording[] = [
 		featured: false
 	},
 	{
+		title: 'Lydia',
+		year: 'October 2025',
+		audioPath: 'audio/sam/Lydia - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
+		title: 'Morning Activity',
+		year: 'November 2026',
+		audioPath: 'audio/sam/Morning Activity - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
 		title: 'Not Gonna Be OK',
 		year: 'March 2026',
 		audioPath: 'audio/sam/Not Gonna Be OK - Preview - v1 - Audio.mp3',
+		featured: false
+	},
+	{
+		title: 'Rocket Science',
+		year: 'December 2026',
+		audioPath: 'audio/sam/Rocket Science - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
+		title: 'Stay Out',
+		year: 'September 2026',
+		audioPath: 'audio/sam/Stay Out - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
+		title: 'Sunday',
+		year: 'September 2026',
+		audioPath: 'audio/sam/Sunday - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
+		title: 'Taking Over',
+		year: 'November 2026',
+		audioPath: 'audio/sam/Taking Over - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
+		title: 'Testing Fate',
+		year: 'December 2026',
+		audioPath: 'audio/sam/Testing Fate - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
+		title: 'The Darkness of Destiny',
+		year: 'September 2026',
+		audioPath: 'audio/sam/The Darkness of Destiny - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
+		title: 'The Sea',
+		year: 'September 2026',
+		audioPath: 'audio/sam/The Sea - Preview - v1 - Audio.mp3',
+		featured: false,
+		isNew: true
+	},
+	{
+		title: 'Tomorrow',
+		year: 'September 2025',
+		audioPath: 'audio/sam/Tomorrow - Preview - v1 - Audio.mp3',
 		featured: false
 	},
 	{
@@ -229,33 +321,9 @@ export const roughIdeas: Recording[] = [
 		featured: false
 	},
 	{
-		title: 'Demo 26',
-		year: 'Demo',
-		audioPath: 'audio/sam/demos/Demo 26.mp3',
-		featured: false
-	},
-	{
 		title: 'Demo 27',
 		year: 'Demo',
 		audioPath: 'audio/sam/demos/Demo 27.mp3',
-		featured: false
-	},
-	{
-		title: 'Demo 28',
-		year: 'Demo',
-		audioPath: 'audio/sam/demos/Demo 28.mp3',
-		featured: false
-	},
-	{
-		title: 'Demo 30',
-		year: 'Demo',
-		audioPath: 'audio/sam/demos/Demo 30.mp3',
-		featured: false
-	},
-	{
-		title: 'Demo 31',
-		year: 'Demo',
-		audioPath: 'audio/sam/demos/Demo 31.mp3',
 		featured: false
 	},
 	{

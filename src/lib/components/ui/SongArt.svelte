@@ -7,9 +7,17 @@
 		label?: string;
 		large?: boolean;
 		eyebrow?: string;
+		isNew?: boolean;
 	};
 
-	let { tone = 'red', image, label = 'Untitled', large = false, eyebrow }: Props = $props();
+	let {
+		tone = 'red',
+		image,
+		label = 'Untitled',
+		large = false,
+		eyebrow,
+		isNew = false
+	}: Props = $props();
 </script>
 
 <div
@@ -27,4 +35,32 @@
 			<span class="text-5xl opacity-60" aria-hidden="true">♫</span>
 		</div>
 	{/if}
+	{#if isNew}<span class="new-badge">New!</span>{/if}
 </div>
+
+<style>
+	.song-art {
+		position: relative;
+	}
+
+	.new-badge {
+		position: absolute;
+		top: 14px;
+		right: 14px;
+		z-index: 20;
+		padding: 5px 11px;
+		background: #e11d48;
+		color: #fff;
+		font-size: 0.8125rem;
+		font-weight: 700;
+		line-height: 1.2;
+		letter-spacing: 0.01em;
+		white-space: nowrap;
+		border-radius: 9999px;
+		box-shadow:
+			0 0 0 2px #080808,
+			0 4px 10px rgb(0 0 0 / 0.45);
+		transform: rotate(14deg);
+		pointer-events: none;
+	}
+</style>

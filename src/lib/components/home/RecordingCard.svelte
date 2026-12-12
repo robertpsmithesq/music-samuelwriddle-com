@@ -14,7 +14,7 @@
 
 <div class="w-full">
 	<article class="surface-card audio-card overflow-hidden rounded-xl border">
-		<SongArt {tone} label={recording.title} />
+		<SongArt {tone} label={recording.title} isNew={recording.isNew} />
 		<div class="p-5">
 			<div class="mb-4 flex items-center justify-between gap-4 text-left">
 				<div class="min-w-0">

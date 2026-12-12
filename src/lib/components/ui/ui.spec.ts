@@ -53,6 +53,25 @@ describe('ui components', () => {
 		expect(fallback.body).toContain('Featured Recording');
 	});
 
+	it('renders a New! badge only when isNew is set', () => {
+		const withBadge = render(SongArt, {
+			props: {
+				label: 'Racecar',
+				isNew: true
+			}
+		});
+		const withoutBadge = render(SongArt, {
+			props: {
+				label: 'Always'
+			}
+		});
+
+		expect(withBadge.body).toContain('new-badge');
+		expect(withBadge.body).toContain('New!');
+		expect(withoutBadge.body).not.toContain('new-badge');
+		expect(withoutBadge.body).not.toContain('New!');
+	});
+
 	it('renders tags and duration', () => {
 		const { body } = render(TagList, {
 			props: {

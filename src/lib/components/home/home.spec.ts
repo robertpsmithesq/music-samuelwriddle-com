@@ -57,6 +57,20 @@ describe('home components', () => {
 		expect(featuredCard.body).toContain('aria-label="Play Test Song"');
 	});
 
+	it('renders a New! badge on recording cards when isNew is set', () => {
+		const newRecording = { ...recording, isNew: true };
+		const card = render(RecordingCard, { props: { recording: newRecording } });
+		const featuredCard = render(FeaturedRecordingCard, { props: { recording: newRecording } });
+		const existingCard = render(RecordingCard, { props: { recording } });
+
+		expect(card.body).toContain('new-badge');
+		expect(card.body).toContain('New!');
+		expect(featuredCard.body).toContain('new-badge');
+		expect(featuredCard.body).toContain('New!');
+		expect(existingCard.body).not.toContain('new-badge');
+		expect(existingCard.body).not.toContain('New!');
+	});
+
 	it('renders recording card artwork in the requested tone', () => {
 		const { body } = render(RecordingCard, { props: { recording, tone: 'blue' } });
 
