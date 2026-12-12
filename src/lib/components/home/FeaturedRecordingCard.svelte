@@ -14,7 +14,13 @@
 <article
 	class="surface-card audio-card mx-auto w-full max-w-sm overflow-hidden rounded-xl border lg:justify-self-end"
 >
-	<SongArt {tone} label={recording.title} eyebrow="Featured Recording" large />
+	<SongArt
+		{tone}
+		label={recording.title}
+		eyebrow="Featured Recording"
+		large
+		isNew={recording.isNew}
+	/>
 	<div class="p-5">
 		<div class="mb-4 flex items-center justify-between gap-4 text-left">
 			<div class="min-w-0">
